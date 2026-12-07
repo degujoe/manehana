@@ -1,0 +1,465 @@
+{
+ "id": "line2",
+ "answers": {
+  "강남": {
+   "status": "ok",
+   "note": "",
+   "article": "강남역",
+   "qid": "Q17469",
+   "pageviews": 4218,
+   "sitelinks": 10,
+   "mentions": 2267
+  },
+  "홍대입구": {
+   "status": "ok",
+   "note": "",
+   "article": "홍대입구역",
+   "qid": "Q54267",
+   "pageviews": 5236,
+   "sitelinks": 9,
+   "mentions": 76
+  },
+  "잠실": {
+   "status": "ok",
+   "note": "",
+   "article": "잠실역",
+   "qid": "Q75330",
+   "pageviews": 4139,
+   "sitelinks": 11,
+   "mentions": 2157
+  },
+  "신촌": {
+   "status": "ok",
+   "note": "",
+   "article": "신촌역 (지하)",
+   "qid": "Q495627",
+   "pageviews": 1621,
+   "sitelinks": 11,
+   "mentions": 978
+  },
+  "시청": {
+   "status": "ok",
+   "note": "",
+   "article": "시청역 (서울)",
+   "qid": "Q246660",
+   "pageviews": 2997,
+   "sitelinks": 15,
+   "mentions": 5140
+  },
+  "건대입구": {
+   "status": "ok",
+   "note": "",
+   "article": "건대입구역",
+   "qid": "Q68859",
+   "pageviews": 3021,
+   "sitelinks": 11,
+   "mentions": 72
+  },
+  "성수": {
+   "status": "ok",
+   "note": "",
+   "article": "성수역",
+   "qid": "Q488271",
+   "pageviews": 4347,
+   "sitelinks": 9,
+   "mentions": 337
+  },
+  "왕십리": {
+   "status": "ok",
+   "note": "",
+   "article": "왕십리역",
+   "qid": "Q17184",
+   "pageviews": 5464,
+   "sitelinks": 10,
+   "mentions": 526
+  },
+  "사당": {
+   "status": "ok",
+   "note": "",
+   "article": "사당역",
+   "qid": "Q49098",
+   "pageviews": 4185,
+   "sitelinks": 12,
+   "mentions": 1299
+  },
+  "신림": {
+   "status": "ok",
+   "note": "",
+   "article": "신림역",
+   "qid": "Q487848",
+   "pageviews": 2425,
+   "sitelinks": 9,
+   "mentions": 187
+  },
+  "신도림": {
+   "status": "ok",
+   "note": "",
+   "article": "신도림역",
+   "qid": "Q43298",
+   "pageviews": 3882,
+   "sitelinks": 15,
+   "mentions": 138
+  },
+  "역삼": {
+   "status": "ok",
+   "note": "",
+   "article": "역삼역",
+   "qid": "Q488791",
+   "pageviews": 1760,
+   "sitelinks": 9,
+   "mentions": 99
+  },
+  "삼성": {
+   "status": "ok",
+   "note": "",
+   "article": "삼성역",
+   "qid": "Q488348",
+   "pageviews": 4371,
+   "sitelinks": 9,
+   "mentions": 8441
+  },
+  "선릉": {
+   "status": "ok",
+   "note": "",
+   "article": "선릉역",
+   "qid": "Q20204",
+   "pageviews": 2881,
+   "sitelinks": 10,
+   "mentions": 102
+  },
+  "교대": {
+   "status": "ok",
+   "note": "",
+   "article": "교대역 (서울)",
+   "qid": "Q49099",
+   "pageviews": 2726,
+   "sitelinks": 11,
+   "mentions": 799
+  },
+  "합정": {
+   "status": "ok",
+   "note": "",
+   "article": "합정역",
+   "qid": "Q498168",
+   "pageviews": 3564,
+   "sitelinks": 10,
+   "mentions": 57
+  },
+  "을지로입구": {
+   "status": "ok",
+   "note": "",
+   "article": "을지로입구역",
+   "qid": "Q487872",
+   "pageviews": 2890,
+   "sitelinks": 9,
+   "mentions": 40
+  },
+  "서울대입구": {
+   "status": "ok",
+   "note": "",
+   "article": "서울대입구역",
+   "qid": "Q487598",
+   "pageviews": 1807,
+   "sitelinks": 9,
+   "mentions": 35
+  },
+  "이대": {
+   "status": "ok",
+   "note": "",
+   "article": "이대역",
+   "qid": "Q488243",
+   "pageviews": 1126,
+   "sitelinks": 9,
+   "mentions": 131
+  },
+  "동대문역사문화공원": {
+   "status": "ok",
+   "note": "",
+   "article": "동대문역사문화공원역",
+   "qid": "Q129579",
+   "pageviews": 5007,
+   "sitelinks": 14,
+   "mentions": 132
+  },
+  "구로디지털단지": {
+   "status": "ok",
+   "note": "",
+   "article": "구로디지털단지역",
+   "qid": "Q488236",
+   "pageviews": 3279,
+   "sitelinks": 9,
+   "mentions": 24
+  },
+  "잠실새내": {
+   "status": "ok",
+   "note": "",
+   "article": "잠실새내역",
+   "qid": "Q488126",
+   "pageviews": 6057,
+   "sitelinks": 9,
+   "mentions": 7
+  },
+  "종합운동장": {
+   "status": "ok",
+   "note": "",
+   "article": "종합운동장역 (서울)",
+   "qid": "Q491563",
+   "pageviews": 2754,
+   "sitelinks": 10,
+   "mentions": 345
+  },
+  "당산": {
+   "status": "ok",
+   "note": "",
+   "article": "당산역",
+   "qid": "Q59997",
+   "pageviews": 2280,
+   "sitelinks": 10,
+   "mentions": 187
+  },
+  "을지로3가": {
+   "status": "ok",
+   "note": "",
+   "article": "을지로3가역",
+   "qid": "Q79981",
+   "pageviews": 3433,
+   "sitelinks": 11,
+   "mentions": 41
+  },
+  "을지로4가": {
+   "status": "ok",
+   "note": "",
+   "article": "을지로4가역",
+   "qid": "Q490758",
+   "pageviews": 2247,
+   "sitelinks": 10,
+   "mentions": 47
+  },
+  "신당": {
+   "status": "ok",
+   "note": "",
+   "article": "신당역",
+   "qid": "Q498114",
+   "pageviews": 2311,
+   "sitelinks": 11,
+   "mentions": 705
+  },
+  "상왕십리": {
+   "status": "ok",
+   "note": "",
+   "article": "상왕십리역",
+   "qid": "Q488255",
+   "pageviews": 1113,
+   "sitelinks": 10,
+   "mentions": 21
+  },
+  "한양대": {
+   "status": "ok",
+   "note": "",
+   "article": "한양대역",
+   "qid": "Q488249",
+   "pageviews": 1346,
+   "sitelinks": 9,
+   "mentions": 466
+  },
+  "뚝섬": {
+   "status": "ok",
+   "note": "",
+   "article": "뚝섬역",
+   "qid": "Q488263",
+   "pageviews": 1944,
+   "sitelinks": 11,
+   "mentions": 93
+  },
+  "구의": {
+   "status": "ok",
+   "note": "",
+   "article": "구의역",
+   "qid": "Q488778",
+   "pageviews": 1826,
+   "sitelinks": 10,
+   "mentions": 2787
+  },
+  "강변": {
+   "status": "ok",
+   "note": "",
+   "article": "강변역",
+   "qid": "Q488101",
+   "pageviews": 2818,
+   "sitelinks": 10,
+   "mentions": 739
+  },
+  "잠실나루": {
+   "status": "ok",
+   "note": "",
+   "article": "잠실나루역",
+   "qid": "Q490666",
+   "pageviews": 2400,
+   "sitelinks": 11,
+   "mentions": 8
+  },
+  "서초": {
+   "status": "ok",
+   "note": "",
+   "article": "서초역",
+   "qid": "Q488083",
+   "pageviews": 1150,
+   "sitelinks": 9,
+   "mentions": 1000
+  },
+  "방배": {
+   "status": "ok",
+   "note": "",
+   "article": "방배역",
+   "qid": "Q488239",
+   "pageviews": 1351,
+   "sitelinks": 9,
+   "mentions": 403
+  },
+  "낙성대": {
+   "status": "ok",
+   "note": "",
+   "article": "낙성대역",
+   "qid": "Q50010",
+   "pageviews": 1913,
+   "sitelinks": 10,
+   "mentions": 36
+  },
+  "봉천": {
+   "status": "ok",
+   "note": "",
+   "article": "봉천역",
+   "qid": "Q488265",
+   "pageviews": 986,
+   "sitelinks": 9,
+   "mentions": 241
+  },
+  "신대방": {
+   "status": "ok",
+   "note": "",
+   "article": "신대방역",
+   "qid": "Q487835",
+   "pageviews": 1411,
+   "sitelinks": 9,
+   "mentions": 65
+  },
+  "대림": {
+   "status": "ok",
+   "note": "",
+   "article": "대림역",
+   "qid": "Q69008",
+   "pageviews": 1990,
+   "sitelinks": 10,
+   "mentions": 457
+  },
+  "문래": {
+   "status": "ok",
+   "note": "",
+   "article": "문래역",
+   "qid": "Q487853",
+   "pageviews": 1301,
+   "sitelinks": 10,
+   "mentions": 45
+  },
+  "영등포구청": {
+   "status": "ok",
+   "note": "",
+   "article": "영등포구청역",
+   "qid": "Q490667",
+   "pageviews": 1941,
+   "sitelinks": 10,
+   "mentions": 68
+  },
+  "아현": {
+   "status": "ok",
+   "note": "",
+   "article": "아현역",
+   "qid": "Q490677",
+   "pageviews": 1145,
+   "sitelinks": 10,
+   "mentions": 235
+  },
+  "충정로": {
+   "status": "ok",
+   "note": "",
+   "article": "충정로역",
+   "qid": "Q498145",
+   "pageviews": 1770,
+   "sitelinks": 10,
+   "mentions": 249
+  },
+  "신답": {
+   "status": "ok",
+   "note": "",
+   "article": "신답역",
+   "qid": "Q488809",
+   "pageviews": 1096,
+   "sitelinks": 9,
+   "mentions": 18
+  },
+  "용두": {
+   "status": "ok",
+   "note": "",
+   "article": "용두역",
+   "qid": "Q488801",
+   "pageviews": 755,
+   "sitelinks": 9,
+   "mentions": 637
+  },
+  "신설동": {
+   "status": "ok",
+   "note": "",
+   "article": "신설동역",
+   "qid": "Q490460",
+   "pageviews": 2573,
+   "sitelinks": 13,
+   "mentions": 167
+  },
+  "양천구청": {
+   "status": "ok",
+   "note": "",
+   "article": "양천구청역",
+   "qid": "Q488276",
+   "pageviews": 782,
+   "sitelinks": 9,
+   "mentions": 31
+  },
+  "신정네거리": {
+   "status": "ok",
+   "note": "",
+   "article": "신정네거리역",
+   "qid": "Q488259",
+   "pageviews": 1474,
+   "sitelinks": 10,
+   "mentions": 11
+  },
+  "까치산": {
+   "status": "ok",
+   "note": "",
+   "article": "까치산역",
+   "qid": "Q490909",
+   "pageviews": 2624,
+   "sitelinks": 13,
+   "mentions": 59
+  },
+  "용답": {
+   "status": "ok",
+   "note": "",
+   "article": "용답역",
+   "qid": "Q488108",
+   "pageviews": 949,
+   "sitelinks": 9,
+   "mentions": 16
+  },
+  "도림천": {
+   "status": "ok",
+   "note": "",
+   "article": "도림천역",
+   "qid": "Q488782",
+   "pageviews": 628,
+   "sitelinks": 10,
+   "mentions": 42
+  }
+ },
+ "collected": "2026-12-07"
+}

@@ -1,0 +1,771 @@
+{
+ "id": "korea_city",
+ "answers": {
+  "서울": {
+   "status": "ok",
+   "note": "",
+   "article": "서울특별시",
+   "qid": "Q8684",
+   "pageviews": 134102,
+   "sitelinks": 223,
+   "mentions": 38024
+  },
+  "부산": {
+   "status": "ok",
+   "note": "",
+   "article": "부산광역시",
+   "qid": "Q16520",
+   "pageviews": 53981,
+   "sitelinks": 127,
+   "mentions": 16276
+  },
+  "대구": {
+   "status": "ok",
+   "note": "",
+   "article": "대구광역시",
+   "qid": "Q20927",
+   "pageviews": 45909,
+   "sitelinks": 96,
+   "mentions": 12688
+  },
+  "인천": {
+   "status": "ok",
+   "note": "",
+   "article": "인천광역시",
+   "qid": "Q20934",
+   "pageviews": 37185,
+   "sitelinks": 108,
+   "mentions": 12404
+  },
+  "대전": {
+   "status": "ok",
+   "note": "",
+   "article": "대전광역시",
+   "qid": "Q20921",
+   "pageviews": 34956,
+   "sitelinks": 90,
+   "mentions": 28217
+  },
+  "울산": {
+   "status": "ok",
+   "note": "",
+   "article": "울산광역시",
+   "qid": "Q41278",
+   "pageviews": 41604,
+   "sitelinks": 86,
+   "mentions": 8656
+  },
+  "세종": {
+   "status": "ok",
+   "note": "",
+   "article": "세종특별자치시",
+   "qid": "Q20929",
+   "pageviews": 27083,
+   "sitelinks": 60,
+   "mentions": 7436
+  },
+  "전남광주": {
+   "status": "ok",
+   "note": "",
+   "article": "전남광주통합특별시",
+   "qid": "Q138870299",
+   "pageviews": 30917,
+   "sitelinks": 10,
+   "mentions": 1187
+  },
+  "광주": {
+   "status": "ok",
+   "note": "",
+   "article": "광주광역시",
+   "qid": "Q41283",
+   "pageviews": 53307,
+   "sitelinks": 88,
+   "mentions": 11810
+  },
+  "수원": {
+   "status": "ok",
+   "note": "",
+   "article": "수원시",
+   "qid": "Q20714",
+   "pageviews": 25265,
+   "sitelinks": 79,
+   "mentions": 7357
+  },
+  "성남": {
+   "status": "ok",
+   "note": "",
+   "article": "성남시",
+   "qid": "Q42108",
+   "pageviews": 16468,
+   "sitelinks": 59,
+   "mentions": 4152
+  },
+  "고양": {
+   "status": "ok",
+   "note": "",
+   "article": "고양시",
+   "qid": "Q42061",
+   "pageviews": 23677,
+   "sitelinks": 54,
+   "mentions": 3969
+  },
+  "용인": {
+   "status": "ok",
+   "note": "",
+   "article": "용인시",
+   "qid": "Q18459",
+   "pageviews": 18308,
+   "sitelinks": 47,
+   "mentions": 3318
+  },
+  "부천": {
+   "status": "ok",
+   "note": "",
+   "article": "부천시",
+   "qid": "Q42099",
+   "pageviews": 14572,
+   "sitelinks": 50,
+   "mentions": 3076
+  },
+  "안산": {
+   "status": "ok",
+   "note": "",
+   "article": "안산시",
+   "qid": "Q42117",
+   "pageviews": 23635,
+   "sitelinks": 57,
+   "mentions": 3882
+  },
+  "안양": {
+   "status": "ok",
+   "note": "",
+   "article": "안양시",
+   "qid": "Q42120",
+   "pageviews": 10560,
+   "sitelinks": 44,
+   "mentions": 3496
+  },
+  "남양주": {
+   "status": "ok",
+   "note": "",
+   "article": "남양주시",
+   "qid": "Q42084",
+   "pageviews": 14383,
+   "sitelinks": 39,
+   "mentions": 1517
+  },
+  "화성": {
+   "status": "ok",
+   "note": "",
+   "article": "화성시",
+   "qid": "Q42160",
+   "pageviews": 29759,
+   "sitelinks": 48,
+   "mentions": 5139
+  },
+  "평택": {
+   "status": "ok",
+   "note": "",
+   "article": "평택시",
+   "qid": "Q42154",
+   "pageviews": 26151,
+   "sitelinks": 41,
+   "mentions": 3721
+  },
+  "의정부": {
+   "status": "ok",
+   "note": "",
+   "article": "의정부시",
+   "qid": "Q42135",
+   "pageviews": 9439,
+   "sitelinks": 41,
+   "mentions": 4067
+  },
+  "시흥": {
+   "status": "ok",
+   "note": "",
+   "article": "시흥시",
+   "qid": "Q42113",
+   "pageviews": 9515,
+   "sitelinks": 36,
+   "mentions": 2379
+  },
+  "파주": {
+   "status": "ok",
+   "note": "",
+   "article": "파주시",
+   "qid": "Q42153",
+   "pageviews": 15500,
+   "sitelinks": 45,
+   "mentions": 2288
+  },
+  "김포": {
+   "status": "ok",
+   "note": "",
+   "article": "김포시",
+   "qid": "Q42080",
+   "pageviews": 12131,
+   "sitelinks": 44,
+   "mentions": 2528
+  },
+  "광명": {
+   "status": "ok",
+   "note": "",
+   "article": "광명시",
+   "qid": "Q42066",
+   "pageviews": 10142,
+   "sitelinks": 38,
+   "mentions": 2336
+  },
+  "군포": {
+   "status": "ok",
+   "note": "",
+   "article": "군포시",
+   "qid": "Q42075",
+   "pageviews": 6831,
+   "sitelinks": 43,
+   "mentions": 2370
+  },
+  "하남": {
+   "status": "ok",
+   "note": "",
+   "article": "하남시",
+   "qid": "Q42159",
+   "pageviews": 7279,
+   "sitelinks": 41,
+   "mentions": 2554
+  },
+  "오산": {
+   "status": "ok",
+   "note": "",
+   "article": "오산시",
+   "qid": "Q42129",
+   "pageviews": 10221,
+   "sitelinks": 41,
+   "mentions": 2553
+  },
+  "이천": {
+   "status": "ok",
+   "note": "",
+   "article": "이천시",
+   "qid": "Q42136",
+   "pageviews": 9849,
+   "sitelinks": 39,
+   "mentions": 3240
+  },
+  "안성": {
+   "status": "ok",
+   "note": "",
+   "article": "안성시",
+   "qid": "Q42119",
+   "pageviews": 13925,
+   "sitelinks": 45,
+   "mentions": 2282
+  },
+  "의왕": {
+   "status": "ok",
+   "note": "",
+   "article": "의왕시",
+   "qid": "Q42134",
+   "pageviews": 7619,
+   "sitelinks": 37,
+   "mentions": 1683
+  },
+  "양주": {
+   "status": "ok",
+   "note": "",
+   "article": "양주시",
+   "qid": "Q42124",
+   "pageviews": 11397,
+   "sitelinks": 37,
+   "mentions": 2869
+  },
+  "구리": {
+   "status": "ok",
+   "note": "",
+   "article": "구리시",
+   "qid": "Q42071",
+   "pageviews": 7928,
+   "sitelinks": 39,
+   "mentions": 5250
+  },
+  "포천": {
+   "status": "ok",
+   "note": "",
+   "article": "포천시",
+   "qid": "Q42155",
+   "pageviews": 13803,
+   "sitelinks": 35,
+   "mentions": 3070
+  },
+  "동두천": {
+   "status": "ok",
+   "note": "",
+   "article": "동두천시",
+   "qid": "Q42092",
+   "pageviews": 11106,
+   "sitelinks": 39,
+   "mentions": 2311
+  },
+  "과천": {
+   "status": "ok",
+   "note": "",
+   "article": "과천시",
+   "qid": "Q42064",
+   "pageviews": 5785,
+   "sitelinks": 36,
+   "mentions": 1288
+  },
+  "여주": {
+   "status": "ok",
+   "note": "",
+   "article": "여주시",
+   "qid": "Q50257",
+   "pageviews": 11621,
+   "sitelinks": 36,
+   "mentions": 3306
+  },
+  "춘천": {
+   "status": "ok",
+   "note": "",
+   "article": "춘천시",
+   "qid": "Q42148",
+   "pageviews": 12461,
+   "sitelinks": 47,
+   "mentions": 4409
+  },
+  "원주": {
+   "status": "ok",
+   "note": "",
+   "article": "원주시",
+   "qid": "Q42131",
+   "pageviews": 14602,
+   "sitelinks": 42,
+   "mentions": 4826
+  },
+  "강릉": {
+   "status": "ok",
+   "note": "",
+   "article": "강릉시",
+   "qid": "Q42056",
+   "pageviews": 12956,
+   "sitelinks": 50,
+   "mentions": 5173
+  },
+  "동해": {
+   "status": "ok",
+   "note": "",
+   "article": "동해시",
+   "qid": "Q42093",
+   "pageviews": 10801,
+   "sitelinks": 33,
+   "mentions": 4045
+  },
+  "태백": {
+   "status": "ok",
+   "note": "",
+   "article": "태백시",
+   "qid": "Q42150",
+   "pageviews": 9125,
+   "sitelinks": 36,
+   "mentions": 2578
+  },
+  "속초": {
+   "status": "ok",
+   "note": "",
+   "article": "속초시",
+   "qid": "Q42109",
+   "pageviews": 8757,
+   "sitelinks": 32,
+   "mentions": 2316
+  },
+  "삼척": {
+   "status": "ok",
+   "note": "",
+   "article": "삼척시",
+   "qid": "Q42102",
+   "pageviews": 9841,
+   "sitelinks": 33,
+   "mentions": null
+  },
+  "청주": {
+   "status": "ok",
+   "note": "",
+   "article": "청주시",
+   "qid": "Q42147",
+   "pageviews": 17915,
+   "sitelinks": 47,
+   "mentions": 5689
+  },
+  "충주": {
+   "status": "ok",
+   "note": "",
+   "article": "충주시",
+   "qid": "Q31094",
+   "pageviews": 14709,
+   "sitelinks": 43,
+   "mentions": 4409
+  },
+  "제천": {
+   "status": "ok",
+   "note": "",
+   "article": "제천시",
+   "qid": "Q42143",
+   "pageviews": 15023,
+   "sitelinks": 35,
+   "mentions": 2816
+  },
+  "천안": {
+   "status": "ok",
+   "note": "",
+   "article": "천안시",
+   "qid": "Q42146",
+   "pageviews": 15719,
+   "sitelinks": 37,
+   "mentions": 3633
+  },
+  "공주": {
+   "status": "ok",
+   "note": "",
+   "article": "공주시",
+   "qid": "Q42062",
+   "pageviews": 13883,
+   "sitelinks": 40,
+   "mentions": 7850
+  },
+  "보령": {
+   "status": "ok",
+   "note": "",
+   "article": "보령시",
+   "qid": "Q42098",
+   "pageviews": 8297,
+   "sitelinks": 35,
+   "mentions": 2371
+  },
+  "아산": {
+   "status": "ok",
+   "note": "",
+   "article": "아산시",
+   "qid": "Q42114",
+   "pageviews": 13039,
+   "sitelinks": 41,
+   "mentions": 3192
+  },
+  "서산": {
+   "status": "ok",
+   "note": "",
+   "article": "서산시",
+   "qid": "Q42105",
+   "pageviews": 9902,
+   "sitelinks": 35,
+   "mentions": 3173
+  },
+  "논산": {
+   "status": "ok",
+   "note": "",
+   "article": "논산시",
+   "qid": "Q42088",
+   "pageviews": 13460,
+   "sitelinks": 35,
+   "mentions": 2128
+  },
+  "계룡": {
+   "status": "ok",
+   "note": "",
+   "article": "계룡시",
+   "qid": "Q42060",
+   "pageviews": 6523,
+   "sitelinks": 31,
+   "mentions": 1191
+  },
+  "당진": {
+   "status": "ok",
+   "note": "",
+   "article": "당진시",
+   "qid": "Q42089",
+   "pageviews": 15206,
+   "sitelinks": 32,
+   "mentions": 2365
+  },
+  "전주": {
+   "status": "ok",
+   "note": "",
+   "article": "전주시",
+   "qid": "Q42140",
+   "pageviews": 16677,
+   "sitelinks": 54,
+   "mentions": 6972
+  },
+  "군산": {
+   "status": "ok",
+   "note": "",
+   "article": "군산시",
+   "qid": "Q42074",
+   "pageviews": 11507,
+   "sitelinks": 40,
+   "mentions": 3656
+  },
+  "익산": {
+   "status": "ok",
+   "note": "",
+   "article": "익산시",
+   "qid": "Q42137",
+   "pageviews": 15996,
+   "sitelinks": 39,
+   "mentions": 2718
+  },
+  "정읍": {
+   "status": "ok",
+   "note": "",
+   "article": "정읍시",
+   "qid": "Q42141",
+   "pageviews": 10550,
+   "sitelinks": 33,
+   "mentions": 2786
+  },
+  "남원": {
+   "status": "ok",
+   "note": "",
+   "article": "남원시",
+   "qid": "Q42087",
+   "pageviews": 7216,
+   "sitelinks": 30,
+   "mentions": 3251
+  },
+  "김제": {
+   "status": "ok",
+   "note": "",
+   "article": "김제시",
+   "qid": "Q42077",
+   "pageviews": 7204,
+   "sitelinks": 32,
+   "mentions": 2378
+  },
+  "목포": {
+   "status": "ok",
+   "note": "",
+   "article": "목포시",
+   "qid": "Q42094",
+   "pageviews": 17696,
+   "sitelinks": 43,
+   "mentions": 4462
+  },
+  "여수": {
+   "status": "ok",
+   "note": "",
+   "article": "여수시",
+   "qid": "Q42125",
+   "pageviews": 13990,
+   "sitelinks": 43,
+   "mentions": 3782
+  },
+  "순천": {
+   "status": "ok",
+   "note": "most-viewed of 6 articles on disambiguation page 순천시: 순천시 (1950년 선거구), 순천시 (1988년 선거구), 순천시 (2000년 선거구), 순천시 (2016년 선거구), 순천시 (전남광주통합특별시), 순천시 (평안남도)",
+   "article": "순천시 (전남광주통합특별시)",
+   "qid": "Q42112",
+   "pageviews": 5470,
+   "sitelinks": 35,
+   "mentions": 4161
+  },
+  "나주": {
+   "status": "ok",
+   "note": "",
+   "article": "나주시",
+   "qid": "Q42083",
+   "pageviews": 9222,
+   "sitelinks": 31,
+   "mentions": 2910
+  },
+  "광양": {
+   "status": "ok",
+   "note": "",
+   "article": "광양시",
+   "qid": "Q42067",
+   "pageviews": 6726,
+   "sitelinks": 38,
+   "mentions": 2767
+  },
+  "포항": {
+   "status": "ok",
+   "note": "",
+   "article": "포항시",
+   "qid": "Q42157",
+   "pageviews": 18688,
+   "sitelinks": 47,
+   "mentions": 5610
+  },
+  "경주": {
+   "status": "ok",
+   "note": "",
+   "article": "경주시",
+   "qid": "Q42097",
+   "pageviews": 23546,
+   "sitelinks": 55,
+   "mentions": 10417
+  },
+  "김천": {
+   "status": "ok",
+   "note": "",
+   "article": "김천시",
+   "qid": "Q42078",
+   "pageviews": 9788,
+   "sitelinks": 39,
+   "mentions": 3086
+  },
+  "안동": {
+   "status": "ok",
+   "note": "",
+   "article": "안동시",
+   "qid": "Q42116",
+   "pageviews": 14375,
+   "sitelinks": 55,
+   "mentions": 5764
+  },
+  "구미": {
+   "status": "ok",
+   "note": "",
+   "article": "구미시",
+   "qid": "Q42073",
+   "pageviews": 13102,
+   "sitelinks": 44,
+   "mentions": 3445
+  },
+  "영주": {
+   "status": "ok",
+   "note": "",
+   "article": "영주시",
+   "qid": "Q42126",
+   "pageviews": 9645,
+   "sitelinks": 37,
+   "mentions": 4143
+  },
+  "영천": {
+   "status": "ok",
+   "note": "",
+   "article": "영천시",
+   "qid": "Q42128",
+   "pageviews": 7435,
+   "sitelinks": 34,
+   "mentions": 2732
+  },
+  "상주": {
+   "status": "ok",
+   "note": "",
+   "article": "상주시",
+   "qid": "Q42163",
+   "pageviews": 10344,
+   "sitelinks": 37,
+   "mentions": 5363
+  },
+  "문경": {
+   "status": "ok",
+   "note": "",
+   "article": "문경시",
+   "qid": "Q42095",
+   "pageviews": 10647,
+   "sitelinks": 31,
+   "mentions": 3304
+  },
+  "경산": {
+   "status": "ok",
+   "note": "",
+   "article": "경산시",
+   "qid": "Q42059",
+   "pageviews": 8910,
+   "sitelinks": 37,
+   "mentions": 3126
+  },
+  "창원": {
+   "status": "ok",
+   "note": "",
+   "article": "창원시",
+   "qid": "Q243327",
+   "pageviews": 26331,
+   "sitelinks": 61,
+   "mentions": 5027
+  },
+  "진주": {
+   "status": "ok",
+   "note": "",
+   "article": "진주시",
+   "qid": "Q42144",
+   "pageviews": 17751,
+   "sitelinks": 40,
+   "mentions": 6203
+  },
+  "통영": {
+   "status": "ok",
+   "note": "",
+   "article": "통영시",
+   "qid": "Q42152",
+   "pageviews": 13808,
+   "sitelinks": 32,
+   "mentions": 3049
+  },
+  "사천": {
+   "status": "ok",
+   "note": "",
+   "article": "사천시",
+   "qid": "Q42100",
+   "pageviews": 10957,
+   "sitelinks": 31,
+   "mentions": 2880
+  },
+  "김해": {
+   "status": "ok",
+   "note": "",
+   "article": "김해시",
+   "qid": "Q42082",
+   "pageviews": 10743,
+   "sitelinks": 42,
+   "mentions": 3408
+  },
+  "밀양": {
+   "status": "ok",
+   "note": "",
+   "article": "밀양시",
+   "qid": "Q42096",
+   "pageviews": 8919,
+   "sitelinks": 30,
+   "mentions": 4253
+  },
+  "거제": {
+   "status": "ok",
+   "note": "",
+   "article": "거제시",
+   "qid": "Q42057",
+   "pageviews": 13202,
+   "sitelinks": 43,
+   "mentions": 2342
+  },
+  "양산": {
+   "status": "ok",
+   "note": "",
+   "article": "양산시",
+   "qid": "Q42123",
+   "pageviews": 12023,
+   "sitelinks": 35,
+   "mentions": 3744
+  },
+  "제주": {
+   "status": "ok",
+   "note": "",
+   "article": "제주시",
+   "qid": "Q42142",
+   "pageviews": 10481,
+   "sitelinks": 49,
+   "mentions": 8077
+  },
+  "서귀포": {
+   "status": "ok",
+   "note": "",
+   "article": "서귀포시",
+   "qid": "Q42103",
+   "pageviews": 8944,
+   "sitelinks": 40,
+   "mentions": 2208
+  }
+ },
+ "collected": "2026-12-07"
+}

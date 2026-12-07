@@ -1,0 +1,249 @@
+{
+ "id": "joseon",
+ "answers": {
+  "세종": {
+   "status": "ok",
+   "note": "",
+   "article": "세종",
+   "qid": "Q37682",
+   "pageviews": 157391,
+   "sitelinks": 73,
+   "mentions": 7436
+  },
+  "태조": {
+   "status": "ok",
+   "note": "",
+   "article": "태조 (조선)",
+   "qid": "Q378483",
+   "pageviews": 79275,
+   "sitelinks": 46,
+   "mentions": 3713
+  },
+  "정조": {
+   "status": "ok",
+   "note": "",
+   "article": "정조",
+   "qid": "Q26530",
+   "pageviews": 119769,
+   "sitelinks": 35,
+   "mentions": 2150
+  },
+  "영조": {
+   "status": "ok",
+   "note": "",
+   "article": "영조",
+   "qid": "Q485009",
+   "pageviews": 60293,
+   "sitelinks": 31,
+   "mentions": 2348
+  },
+  "태종": {
+   "status": "ok",
+   "note": "",
+   "article": "태종 (조선)",
+   "qid": "Q14304",
+   "pageviews": 101119,
+   "sitelinks": 35,
+   "mentions": 3218
+  },
+  "세조": {
+   "status": "ok",
+   "note": "",
+   "article": "세조 (조선)",
+   "qid": "Q334308",
+   "pageviews": 355856,
+   "sitelinks": 38,
+   "mentions": 1905
+  },
+  "연산군": {
+   "status": "ok",
+   "note": "",
+   "article": "연산군",
+   "qid": "Q470084",
+   "pageviews": 161767,
+   "sitelinks": 33,
+   "mentions": 904
+  },
+  "광해군": {
+   "status": "ok",
+   "note": "",
+   "article": "광해군",
+   "qid": "Q482874",
+   "pageviews": 145052,
+   "sitelinks": 32,
+   "mentions": 1246
+  },
+  "단종": {
+   "status": "ok",
+   "note": "",
+   "article": "단종 (조선)",
+   "qid": "Q485023",
+   "pageviews": 223586,
+   "sitelinks": 28,
+   "mentions": 1317
+  },
+  "고종": {
+   "status": "ok",
+   "note": "",
+   "article": "고종 (대한제국)",
+   "qid": "Q257425",
+   "pageviews": 93379,
+   "sitelinks": 47,
+   "mentions": 4616
+  },
+  "선조": {
+   "status": "ok",
+   "note": "",
+   "article": "선조 (조선)",
+   "qid": "Q484359",
+   "pageviews": 56356,
+   "sitelinks": 32,
+   "mentions": 3087
+  },
+  "숙종": {
+   "status": "ok",
+   "note": "",
+   "article": "숙종 (조선)",
+   "qid": "Q485664",
+   "pageviews": 48671,
+   "sitelinks": 34,
+   "mentions": 2975
+  },
+  "인조": {
+   "status": "ok",
+   "note": "",
+   "article": "인조",
+   "qid": "Q484453",
+   "pageviews": 5239,
+   "sitelinks": 27,
+   "mentions": 6588
+  },
+  "성종": {
+   "status": "ok",
+   "note": "",
+   "article": "성종 (조선)",
+   "qid": "Q484006",
+   "pageviews": 127608,
+   "sitelinks": 28,
+   "mentions": 2445
+  },
+  "순종": {
+   "status": "check",
+   "note": "article intro doesn't mention: 조선",
+   "article": "순종 (대한제국)",
+   "qid": "Q334111",
+   "pageviews": 49195,
+   "sitelinks": 40,
+   "mentions": 1095
+  },
+  "중종": {
+   "status": "ok",
+   "note": "",
+   "article": "중종 (조선)",
+   "qid": "Q483008",
+   "pageviews": 53940,
+   "sitelinks": 28,
+   "mentions": 1779
+  },
+  "철종": {
+   "status": "ok",
+   "note": "",
+   "article": "철종 (조선)",
+   "qid": "Q482850",
+   "pageviews": 28415,
+   "sitelinks": 33,
+   "mentions": 1034
+  },
+  "문종": {
+   "status": "ok",
+   "note": "",
+   "article": "문종 (조선)",
+   "qid": "Q483821",
+   "pageviews": 48367,
+   "sitelinks": 30,
+   "mentions": 1180
+  },
+  "정종": {
+   "status": "ok",
+   "note": "",
+   "article": "정종 (조선)",
+   "qid": "Q485556",
+   "pageviews": 39006,
+   "sitelinks": 31,
+   "mentions": 986
+  },
+  "효종": {
+   "status": "ok",
+   "note": "",
+   "article": "효종 (조선)",
+   "qid": "Q484446",
+   "pageviews": 27897,
+   "sitelinks": 27,
+   "mentions": 1288
+  },
+  "현종": {
+   "status": "ok",
+   "note": "",
+   "article": "현종 (조선)",
+   "qid": "Q484253",
+   "pageviews": 26593,
+   "sitelinks": 27,
+   "mentions": 2435
+  },
+  "명종": {
+   "status": "ok",
+   "note": "",
+   "article": "명종 (조선)",
+   "qid": "Q483641",
+   "pageviews": 41466,
+   "sitelinks": 27,
+   "mentions": 1857
+  },
+  "순조": {
+   "status": "ok",
+   "note": "",
+   "article": "순조",
+   "qid": "Q459964",
+   "pageviews": 53723,
+   "sitelinks": 32,
+   "mentions": 1412
+  },
+  "헌종": {
+   "status": "ok",
+   "note": "",
+   "article": "헌종 (조선)",
+   "qid": "Q484966",
+   "pageviews": 28402,
+   "sitelinks": 30,
+   "mentions": 1159
+  },
+  "예종": {
+   "status": "ok",
+   "note": "",
+   "article": "예종 (조선)",
+   "qid": "Q488694",
+   "pageviews": 50546,
+   "sitelinks": 26,
+   "mentions": 1095
+  },
+  "인종": {
+   "status": "ok",
+   "note": "",
+   "article": "인종 (조선)",
+   "qid": "Q483631",
+   "pageviews": 31424,
+   "sitelinks": 28,
+   "mentions": 6003
+  },
+  "경종": {
+   "status": "ok",
+   "note": "",
+   "article": "경종 (조선)",
+   "qid": "Q484995",
+   "pageviews": 35334,
+   "sitelinks": 30,
+   "mentions": 982
+  }
+ },
+ "collected": "2026-12-07"
+}

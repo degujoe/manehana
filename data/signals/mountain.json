@@ -1,0 +1,627 @@
+{
+ "id": "mountain",
+ "answers": {
+  "한라산": {
+   "status": "ok",
+   "note": "",
+   "article": "한라산",
+   "qid": "Q494645",
+   "pageviews": 16109,
+   "sitelinks": 48,
+   "mentions": 573
+  },
+  "지리산": {
+   "status": "ok",
+   "note": "",
+   "article": "지리산",
+   "qid": "Q483204",
+   "pageviews": 14375,
+   "sitelinks": 24,
+   "mentions": 1671
+  },
+  "설악산": {
+   "status": "ok",
+   "note": "",
+   "article": "설악산",
+   "qid": "Q482644",
+   "pageviews": 15477,
+   "sitelinks": 25,
+   "mentions": 469
+  },
+  "북한산": {
+   "status": "ok",
+   "note": "",
+   "article": "북한산",
+   "qid": "Q494652",
+   "pageviews": 23914,
+   "sitelinks": 18,
+   "mentions": 587
+  },
+  "백두산": {
+   "status": "ok",
+   "note": "",
+   "article": "백두산",
+   "qid": "Q107635",
+   "pageviews": 29246,
+   "sitelinks": 72,
+   "mentions": 915
+  },
+  "남산": {
+   "status": "ok",
+   "note": "most-viewed of 8 articles on disambiguation page 남산: 남산 (경주), 남산 (서울), 남산 (서천), 남산 (순천), 남산 (청도), 남산동 (부산)",
+   "article": "남산 (서울)",
+   "qid": "Q484448",
+   "pageviews": 3875,
+   "sitelinks": 22,
+   "mentions": 1671
+  },
+  "관악산": {
+   "status": "ok",
+   "note": "",
+   "article": "관악산",
+   "qid": "Q626275",
+   "pageviews": 10222,
+   "sitelinks": 12,
+   "mentions": 348
+  },
+  "도봉산": {
+   "status": "ok",
+   "note": "",
+   "article": "도봉산",
+   "qid": "Q626000",
+   "pageviews": 2185,
+   "sitelinks": 10,
+   "mentions": 580
+  },
+  "금강산": {
+   "status": "ok",
+   "note": "",
+   "article": "금강산",
+   "qid": "Q495501",
+   "pageviews": 31778,
+   "sitelinks": 39,
+   "mentions": 741
+  },
+  "덕유산": {
+   "status": "ok",
+   "note": "",
+   "article": "덕유산",
+   "qid": "Q130821",
+   "pageviews": 3425,
+   "sitelinks": 7,
+   "mentions": 305
+  },
+  "속리산": {
+   "status": "ok",
+   "note": "",
+   "article": "속리산",
+   "qid": "Q482720",
+   "pageviews": 4162,
+   "sitelinks": 5,
+   "mentions": 1114
+  },
+  "태백산": {
+   "status": "ok",
+   "note": "",
+   "article": "태백산",
+   "qid": "Q625254",
+   "pageviews": 3734,
+   "sitelinks": 11,
+   "mentions": 411
+  },
+  "소백산": {
+   "status": "ok",
+   "note": "",
+   "article": "소백산",
+   "qid": "Q625589",
+   "pageviews": 4443,
+   "sitelinks": 6,
+   "mentions": 508
+  },
+  "계룡산": {
+   "status": "ok",
+   "note": "",
+   "article": "계룡산",
+   "qid": "Q496427",
+   "pageviews": 5816,
+   "sitelinks": 10,
+   "mentions": 596
+  },
+  "무등산": {
+   "status": "ok",
+   "note": "",
+   "article": "무등산",
+   "qid": "Q6931712",
+   "pageviews": 7699,
+   "sitelinks": 5,
+   "mentions": 661
+  },
+  "내장산": {
+   "status": "ok",
+   "note": "",
+   "article": "내장산",
+   "qid": "Q626648",
+   "pageviews": 4043,
+   "sitelinks": 9,
+   "mentions": 413
+  },
+  "청계산": {
+   "status": "ok",
+   "note": "picked from disambiguation page 청계산",
+   "article": "청계산 (경기/서울)",
+   "qid": "Q5091636",
+   "pageviews": 4239,
+   "sitelinks": 4,
+   "mentions": 297
+  },
+  "오대산": {
+   "status": "ok",
+   "note": "",
+   "article": "오대산",
+   "qid": "Q491028",
+   "pageviews": 2506,
+   "sitelinks": 14,
+   "mentions": 474
+  },
+  "치악산": {
+   "status": "ok",
+   "note": "",
+   "article": "치악산",
+   "qid": "Q5095160",
+   "pageviews": 3328,
+   "sitelinks": 7,
+   "mentions": 414
+  },
+  "월악산": {
+   "status": "ok",
+   "note": "",
+   "article": "월악산",
+   "qid": "Q482709",
+   "pageviews": 2196,
+   "sitelinks": 5,
+   "mentions": 242
+  },
+  "수락산": {
+   "status": "ok",
+   "note": "",
+   "article": "수락산",
+   "qid": "Q626151",
+   "pageviews": 2378,
+   "sitelinks": 8,
+   "mentions": 258
+  },
+  "인왕산": {
+   "status": "ok",
+   "note": "",
+   "article": "인왕산",
+   "qid": "Q625942",
+   "pageviews": 2835,
+   "sitelinks": 9,
+   "mentions": 469
+  },
+  "가야산": {
+   "status": "ok",
+   "note": "",
+   "article": "가야산",
+   "qid": "Q5528708",
+   "pageviews": 3323,
+   "sitelinks": 9,
+   "mentions": 392
+  },
+  "주왕산": {
+   "status": "ok",
+   "note": "",
+   "article": "주왕산",
+   "qid": "Q6319107",
+   "pageviews": 5161,
+   "sitelinks": 4,
+   "mentions": 935
+  },
+  "팔공산": {
+   "status": "ok",
+   "note": "",
+   "article": "팔공산",
+   "qid": "Q624313",
+   "pageviews": 15980,
+   "sitelinks": 8,
+   "mentions": 787
+  },
+  "마니산": {
+   "status": "ok",
+   "note": "",
+   "article": "마니산",
+   "qid": "Q624003",
+   "pageviews": 2075,
+   "sitelinks": 7,
+   "mentions": 49
+  },
+  "불암산": {
+   "status": "ok",
+   "note": "",
+   "article": "불암산",
+   "qid": "Q4998105",
+   "pageviews": 3297,
+   "sitelinks": 9,
+   "mentions": 254
+  },
+  "아차산": {
+   "status": "ok",
+   "note": "",
+   "article": "아차산",
+   "qid": "Q4673558",
+   "pageviews": 4187,
+   "sitelinks": 6,
+   "mentions": 263
+  },
+  "대둔산": {
+   "status": "ok",
+   "note": "most-viewed of 2 articles on disambiguation page 대둔산: 대둔산 (전남), 대둔산 (충남/전북)",
+   "article": "대둔산 (충남/전북)",
+   "qid": "Q5208179",
+   "pageviews": 3768,
+   "sitelinks": 6,
+   "mentions": 654
+  },
+  "월출산": {
+   "status": "ok",
+   "note": "",
+   "article": "월출산",
+   "qid": "Q482741",
+   "pageviews": 3149,
+   "sitelinks": 9,
+   "mentions": 112
+  },
+  "금정산": {
+   "status": "ok",
+   "note": "",
+   "article": "금정산",
+   "qid": "Q482647",
+   "pageviews": 4921,
+   "sitelinks": 9,
+   "mentions": 516
+  },
+  "묘향산": {
+   "status": "ok",
+   "note": "",
+   "article": "묘향산",
+   "qid": "Q492781",
+   "pageviews": 11006,
+   "sitelinks": 19,
+   "mentions": 84
+  },
+  "칠갑산": {
+   "status": "ok",
+   "note": "",
+   "article": "칠갑산",
+   "qid": "Q5098908",
+   "pageviews": 1564,
+   "sitelinks": 5,
+   "mentions": 69
+  },
+  "용문산": {
+   "status": "ok",
+   "note": "picked from disambiguation page 용문산",
+   "article": "용문산 (경기)",
+   "qid": "Q8055033",
+   "pageviews": 786,
+   "sitelinks": 6,
+   "mentions": 384
+  },
+  "유명산": {
+   "status": "ok",
+   "note": "",
+   "article": "유명산",
+   "qid": "Q626674",
+   "pageviews": 791,
+   "sitelinks": 5,
+   "mentions": 140
+  },
+  "명지산": {
+   "status": "ok",
+   "note": "",
+   "article": "명지산",
+   "qid": "Q8528363",
+   "pageviews": 416,
+   "sitelinks": 5,
+   "mentions": 133
+  },
+  "운악산": {
+   "status": "ok",
+   "note": "",
+   "article": "운악산",
+   "qid": "Q8528375",
+   "pageviews": 1719,
+   "sitelinks": 6,
+   "mentions": 287
+  },
+  "소요산": {
+   "status": "ok",
+   "note": "",
+   "article": "소요산",
+   "qid": "Q623938",
+   "pageviews": 2038,
+   "sitelinks": 7,
+   "mentions": 206
+  },
+  "감악산": {
+   "status": "ok",
+   "note": "most-viewed of 3 articles on disambiguation page 감악산: 감악산 (강원/충북), 감악산 (경기), 감악산 (경남)",
+   "article": "감악산 (경기)",
+   "qid": "Q5519553",
+   "pageviews": 1648,
+   "sitelinks": 4,
+   "mentions": 183
+  },
+  "청량산": {
+   "status": "ok",
+   "note": "most-viewed of 3 articles on disambiguation page 청량산: 청량산 (경북), 청량산 (서울/경기), 청량산 (인천)",
+   "article": "청량산 (경북)",
+   "qid": "Q5091652",
+   "pageviews": 1382,
+   "sitelinks": 6,
+   "mentions": 508
+  },
+  "황매산": {
+   "status": "ok",
+   "note": "",
+   "article": "황매산",
+   "qid": "Q5952045",
+   "pageviews": 1340,
+   "sitelinks": 7,
+   "mentions": 21
+  },
+  "두륜산": {
+   "status": "ok",
+   "note": "",
+   "article": "두륜산",
+   "qid": "Q5316834",
+   "pageviews": 1021,
+   "sitelinks": 4,
+   "mentions": 71
+  },
+  "가지산": {
+   "status": "ok",
+   "note": "most-viewed of 2 articles on disambiguation page 가지산: 가지산 (경상도), 가지산 (전남)",
+   "article": "가지산 (경상도)",
+   "qid": "Q5517618",
+   "pageviews": 1090,
+   "sitelinks": 4,
+   "mentions": 229
+  },
+  "신불산": {
+   "status": "ok",
+   "note": "",
+   "article": "신불산",
+   "qid": "Q7521890",
+   "pageviews": 1127,
+   "sitelinks": 4,
+   "mentions": 125
+  },
+  "비슬산": {
+   "status": "ok",
+   "note": "",
+   "article": "비슬산",
+   "qid": "Q4917297",
+   "pageviews": 2677,
+   "sitelinks": 8,
+   "mentions": 496
+  },
+  "무학산": {
+   "status": "ok",
+   "note": "picked from disambiguation page 무학산",
+   "article": "무학산 (경남)",
+   "qid": "Q624473",
+   "pageviews": 730,
+   "sitelinks": 5,
+   "mentions": 119
+  },
+  "칠보산": {
+   "status": "ok",
+   "note": "most-viewed of 2 articles on disambiguation page 칠보산: 칠보산 (경기), 칠보산 (함경북도)",
+   "article": "칠보산 (함경북도)",
+   "qid": "Q708609",
+   "pageviews": 1370,
+   "sitelinks": 13,
+   "mentions": 444
+  },
+  "천관산": {
+   "status": "ok",
+   "note": "",
+   "article": "천관산",
+   "qid": "Q5091668",
+   "pageviews": 1222,
+   "sitelinks": 6,
+   "mentions": 97
+  },
+  "조계산": {
+   "status": "ok",
+   "note": "",
+   "article": "조계산",
+   "qid": "Q6214838",
+   "pageviews": 1025,
+   "sitelinks": 6,
+   "mentions": 181
+  },
+  "민주지산": {
+   "status": "ok",
+   "note": "",
+   "article": "민주지산",
+   "qid": "Q8533668",
+   "pageviews": 1377,
+   "sitelinks": 5,
+   "mentions": 234
+  },
+  "황악산": {
+   "status": "ok",
+   "note": "",
+   "article": "황악산",
+   "qid": "Q5951990",
+   "pageviews": 716,
+   "sitelinks": 5,
+   "mentions": 238
+  },
+  "화왕산": {
+   "status": "ok",
+   "note": "",
+   "article": "화왕산",
+   "qid": "Q5952091",
+   "pageviews": 929,
+   "sitelinks": 7,
+   "mentions": 376
+  },
+  "운장산": {
+   "status": "ok",
+   "note": "",
+   "article": "운장산",
+   "qid": "Q7896931",
+   "pageviews": 890,
+   "sitelinks": 6,
+   "mentions": 116
+  },
+  "응봉산": {
+   "status": "ok",
+   "note": "most-viewed of 3 articles on disambiguation page 응봉산: 응봉산 (경북/강원), 응봉산 (서울), 응봉산 (홍천)",
+   "article": "응봉산 (서울)",
+   "qid": "Q8017617",
+   "pageviews": 994,
+   "sitelinks": 6,
+   "mentions": 365
+  },
+  "영축산": {
+   "status": "ok",
+   "note": "",
+   "article": "영축산",
+   "qid": "Q8052458",
+   "pageviews": 3472,
+   "sitelinks": 3,
+   "mentions": 126
+  },
+  "재약산": {
+   "status": "ok",
+   "note": "",
+   "article": "재약산",
+   "qid": "Q6121735",
+   "pageviews": 923,
+   "sitelinks": 5,
+   "mentions": 15
+  },
+  "간월산": {
+   "status": "ok",
+   "note": "",
+   "article": "간월산",
+   "qid": "Q626681",
+   "pageviews": 473,
+   "sitelinks": 4,
+   "mentions": 115
+  },
+  "백운산": {
+   "status": "ok",
+   "note": "most-viewed of 9 articles on disambiguation page 백운산: 백운산 (강원), 백운산 (강원/충북), 백운산 (경기), 백운산 (경기/강원), 백운산 (울산), 백운산 (의왕시)",
+   "article": "백운산 (작가)",
+   "qid": "Q65250467",
+   "pageviews": 876,
+   "sitelinks": 1,
+   "mentions": 720
+  },
+  "축령산": {
+   "status": "ok",
+   "note": "picked from disambiguation page 축령산",
+   "article": "축령산 (경기)",
+   "qid": "Q5116393",
+   "pageviews": 935,
+   "sitelinks": 5,
+   "mentions": 189
+  },
+  "천마산": {
+   "status": "ok",
+   "note": "most-viewed of 3 articles on disambiguation page 천마산: 천마산 (남양주), 천마산 (부산), 천마산 (하남)",
+   "article": "천마산 (남양주)",
+   "qid": "Q5091679",
+   "pageviews": 1492,
+   "sitelinks": 6,
+   "mentions": 212
+  },
+  "예봉산": {
+   "status": "ok",
+   "note": "",
+   "article": "예봉산",
+   "qid": "Q8051029",
+   "pageviews": 1229,
+   "sitelinks": 5,
+   "mentions": 137
+  },
+  "검단산": {
+   "status": "ok",
+   "note": "most-viewed of 2 articles on disambiguation page 검단산: 검단산 (성남/광주), 검단산 (하남/광주)",
+   "article": "검단산 (하남/광주)",
+   "qid": "Q5535460",
+   "pageviews": 1246,
+   "sitelinks": 4,
+   "mentions": 168
+  },
+  "사패산": {
+   "status": "ok",
+   "note": "",
+   "article": "사패산",
+   "qid": "Q16164152",
+   "pageviews": 1190,
+   "sitelinks": 1,
+   "mentions": 354
+  },
+  "가리왕산": {
+   "status": "ok",
+   "note": "",
+   "article": "가리왕산",
+   "qid": "Q5523374",
+   "pageviews": 1624,
+   "sitelinks": 6,
+   "mentions": 11
+  },
+  "대암산": {
+   "status": "ok",
+   "note": "picked from disambiguation page 대암산",
+   "article": "대암산 (강원)",
+   "qid": "Q5208144",
+   "pageviews": 560,
+   "sitelinks": 8,
+   "mentions": 271
+  },
+  "점봉산": {
+   "status": "ok",
+   "note": "",
+   "article": "점봉산",
+   "qid": "Q6180125",
+   "pageviews": 1415,
+   "sitelinks": 4,
+   "mentions": 275
+  },
+  "계방산": {
+   "status": "ok",
+   "note": "picked from disambiguation page 계방산",
+   "article": "계방산 (강원)",
+   "qid": "Q623665",
+   "pageviews": 358,
+   "sitelinks": 7,
+   "mentions": 139
+  },
+  "방태산": {
+   "status": "ok",
+   "note": "",
+   "article": "방태산",
+   "qid": "Q626912",
+   "pageviews": 583,
+   "sitelinks": 8,
+   "mentions": 133
+  },
+  "마이산": {
+   "status": "ok",
+   "note": "",
+   "article": "마이산",
+   "qid": "Q562938",
+   "pageviews": 3655,
+   "sitelinks": 7,
+   "mentions": 498
+  }
+ },
+ "collected": "2026-12-07"
+}
