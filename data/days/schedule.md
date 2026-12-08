@@ -1,19 +1,20 @@
 # 만에 하나 daily schedule
 
-Updated 2026-12-08 23:52 KST · 10 live questions · 0 never used yet.
+Updated 2026-12-09 08:59 KST · 10 live questions · 0 never used yet.
 
 Each day needs 7 questions. To go 60 days without a repeat the pool needs 420 questions.
 
 | # | date | questions | note |
 |---|---|---|---|
+| 51 | 2026-12-16 | 생선, 섬, 2호선, 김치, 조선의 왕, 전통 놀이, 성씨 | repeats within 60 days: fish, island, line2, kimchi, joseon, play, surname |
 | 50 | 2026-12-15 | 전통 놀이, 성씨, 국악기, 조선의 왕, 김치, 과일, 산 | repeats within 60 days: play, surname, gugak, joseon, kimchi, fruit, mountain |
 | 49 | 2026-12-14 | 2호선, 조선의 왕, 과일, 김치, 산, 섬, 생선 | repeats within 60 days: line2, joseon, fruit, kimchi, mountain, island, fish |
 | 48 | 2026-12-13 | 생선, 김치, 국악기, 성씨, 전통 놀이, 산, 섬 | repeats within 60 days: fish, kimchi, gugak, surname, play, mountain, island |
 | 47 | 2026-12-12 | 과일, 조선의 왕, 섬, 산, 2호선, 전통 놀이, 성씨 | repeats within 60 days: fruit, joseon, island, mountain, line2, play, surname |
 | 46 | 2026-12-11 | 성씨, 2호선, 김치, 생선, 국악기, 산, 전통 놀이 | repeats within 60 days: surname, line2, kimchi, fish, gugak, mountain, play |
-| 45 | 2026-12-10 | 국악기, 조선의 왕, 전통 놀이, 생선, 과일, 산, 섬 | repeats within 60 days: gugak, joseon, play, fish, fruit, mountain, island |
-| 44 | 2026-12-09 | 생선, 성씨, 과일, 김치, 2호선, 산, 섬 |  |
-| 43 | 2026-12-08 | 국악기, 전통 놀이, 김치, 조선의 왕, 2호선, 산, 섬 | today |
+| 45 | 2026-12-10 | 국악기, 조선의 왕, 전통 놀이, 생선, 과일, 산, 섬 |  |
+| 44 | 2026-12-09 | 생선, 성씨, 과일, 김치, 2호선, 산, 섬 | today |
+| 43 | 2026-12-08 | 국악기, 전통 놀이, 김치, 조선의 왕, 2호선, 산, 섬 | played |
 | 42 | 2026-12-07 | 성씨, 2호선, 생선, 산, 조선의 왕, 섬, 과일 | played |
 | 41 | 2026-12-06 | 전통 놀이, 섬, 과일, 산, 김치, 조선의 왕, 국악기 | played |
 | 40 | 2026-12-05 | 국악기, 성씨, 김치, 산, 생선, 조선의 왕, 2호선 | played |
